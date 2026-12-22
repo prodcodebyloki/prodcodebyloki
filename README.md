@@ -41,6 +41,7 @@
 <img src="assets/cards/langchain-float.svg" width="128" height="136" alt="LangChain"/>
 <img src="assets/cards/googleadk-float.svg" width="128" height="136" alt="Google ADK"/>
 <img src="assets/cards/crewai-float.svg" width="128" height="136" alt="CrewAI"/>
+<img src="assets/cards/agno-float.svg" width="128" height="136" alt="Agno"/>
 <img src="assets/cards/llamaindex-float.svg" width="128" height="136" alt="LlamaIndex"/>
 </p>
 
